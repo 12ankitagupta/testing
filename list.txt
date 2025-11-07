@@ -1,0 +1,4 @@
+soap
+shampoo
+rice
+wheat
